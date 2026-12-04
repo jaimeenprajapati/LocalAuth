@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+src-tauri/target/
+
+# Local vault, backups, and lockout state
+*.lauth
+*.tmp
+*.previous
+lockout.state
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
